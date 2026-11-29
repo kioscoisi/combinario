@@ -1,94 +1,42 @@
 {
  "quiniela": {
-  "j": 25,
-  "f": "2026-11-29",
-  "hasta": "2026-11-29",
+  "j": 26,
+  "f": "2026-12-02",
+  "hasta": "2026-12-02",
   "m": [
-   "Betis - Rayo Vallecano",
-   "Málaga - Athletic Club",
-   "Elche - At. Madrid",
-   "Real Madrid - Alavés",
-   "Valencia - Osasuna",
-   "Deportivo - Barcelona",
-   "Celta - Villarreal",
-   "Real Sociedad - Sevilla",
-   "Las Palmas - Andorra",
-   "Albacete - Tenerife",
-   "Eibar - Burgos",
-   "Granada - Ceuta",
-   "Mallorca - Castellón",
-   "Almería - Sporting",
-   "Espanyol - Getafe"
+   "Real Sociedad - Real Madrid",
+   "Albacete - Las Palmas",
+   "Fc Cartagena - Elche",
+   "Cd Extremadura - Betis",
+   "Cd Numancia - Athletic Club",
+   "Mirandés - Leganés",
+   "Almería - Granada",
+   "Cf Rayo Majadahonda - Mallorca",
+   "Sestao Rc - Villarreal",
+   "Cd Atlético Paso - Sevilla",
+   "Sd Amorebieta - Osasuna",
+   "R. Zaragoza - Burgos",
+   "Cd Coria - Málaga",
+   "R Jaén Cf - Valencia",
+   "Barcelona - At. Madrid"
   ],
-  "pct": {
-   "f": "2026-11-28",
-   "p": [
-    [81,13,6],
-    [15,24,61],
-    [7,11,82],
-    [93,4,3],
-    [53,32,15],
-    [6,7,87],
-    [27,33,40],
-    [52,30,18],
-    [79,13,8],
-    [39,35,26],
-    [51,33,16],
-    [87,8,5],
-    [35,32,33],
-    [76,15,9]
-   ],
-   "pl": [
-    [7,39,47,7],
-    [33,54,11,2]
-   ]
-  },
   "rec": {
-   "j": 23,
-   "f": "2026-11-22",
-   "v": 2940306.75
+   "j": 24,
+   "f": "2026-11-25",
+   "v": 1052406
   }
  },
  "quinigol": {
-  "j": 27,
-  "f": "2026-11-29",
-  "hasta": "2026-11-29",
+  "j": 28,
+  "f": "2026-12-02",
+  "hasta": "2026-12-02",
   "m": [
-   "Betis - Rayo Vallecano",
-   "Málaga - Athletic Club",
-   "Elche - At. Madrid",
-   "Real Madrid - Alavés",
-   "Deportivo - Barcelona",
-   "Celta - Villarreal"
-  ],
-  "pct": {
-   "f": "2026-11-28",
-   "p": [
-    [
-     [5,20,49,26],
-     [35,51,12,2]
-    ],
-    [
-     [31,51,14,4],
-     [10,34,42,14]
-    ],
-    [
-     [43,44,9,4],
-     [5,19,44,32]
-    ],
-    [
-     [4,7,17,72],
-     [49,41,7,3]
-    ],
-    [
-     [31,51,14,4],
-     [5,9,20,66]
-    ],
-    [
-     [14,53,27,6],
-     [11,40,37,12]
-    ]
-   ]
-  }
+   "Real Sociedad - Real Madrid",
+   "Albacete - Las Palmas",
+   "Cd Extremadura - Betis",
+   "Cd Numancia - Athletic Club",
+   "Sestao Rc - Villarreal",
+   "Barcelona - At. Madrid"
+  ]
  }
 }

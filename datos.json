@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T17:25+01:00",
+ "actualizado": "2026-12-02T21:47+01:00",
  "fuente": "Loterías y Apuestas del Estado (web oficial, leída desde el navegador del punto de venta)",
  "botes": {
   "primitiva": {
@@ -7,8 +7,8 @@
    "f": "2026-12-03"
   },
   "bonoloto": {
-   "n": 1500000,
-   "f": "2026-12-02"
+   "n": 0,
+   "f": "2026-12-03"
   },
   "euromillones": {
    "n": 130000000,
@@ -2043,6 +2043,46 @@
    }
   ],
   "bonoloto": [
+   {
+    "ymd": "2026-12-02",
+    "main": [
+     22,
+     25,
+     33,
+     36,
+     39,
+     49
+    ],
+    "comp": 9,
+    "reint": 0,
+    "x": [],
+    "prem": [
+     {
+      "t": "1ª (6 Aciertos)",
+      "p": 0
+     },
+     {
+      "t": "2ª (5 Aciertos + C)",
+      "p": 176410.83
+     },
+     {
+      "t": "3ª (5 Aciertos)",
+      "p": 1037.71
+     },
+     {
+      "t": "4ª (4 Aciertos)",
+      "p": 25.48
+     },
+     {
+      "t": "5ª (3 Aciertos)",
+      "p": 4
+     },
+     {
+      "t": "Reintegro",
+      "p": 0.5
+     }
+    ]
+   },
    {
     "ymd": "2026-12-01",
     "main": [

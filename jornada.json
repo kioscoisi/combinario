@@ -1,94 +1,42 @@
 {
  "quiniela": {
-  "j": 29,
-  "f": "2026-12-13",
-  "hasta": "2026-12-13",
+  "j": 30,
+  "f": "2026-12-16",
+  "hasta": "2026-12-16",
   "m": [
-   "Levante - Alavés",
-   "Villarreal - Rayo Vallecano",
-   "Málaga - Barcelona",
-   "Betis - Racing De Santander",
-   "At. Madrid - Valencia",
-   "Deportivo - Athletic Club",
-   "Real Sociedad - Getafe",
-   "Granada - Girona",
-   "Córdoba - Castellón",
-   "Mallorca - Burgos",
-   "Valencia (F) - Barcelona (F)",
-   "Alavés (F) - Real Madrid (F)",
-   "Real Sociedad (F) - At. Madrid (F)",
-   "Espanyol (F) - Sevilla (F)",
-   "Real Madrid - Osasuna"
+   "Antequera Cf - Villarreal",
+   "R. Zaragoza - Barcelona",
+   "Fc Cartagena - Sevilla",
+   "Castellón - Albacete",
+   "Arosa Sc - At. Madrid",
+   "Cf Rayo Majadahonda - Osasuna",
+   "Sant Andreu - Valencia",
+   "Mirandés - Deportivo",
+   "Cádiz - Sporting",
+   "Granada - Athletic Club",
+   "R. Ávila - Real Madrid",
+   "Panathinaikos - Brighton",
+   "Atalanta - Mjallby",
+   "Gent - Brann",
+   "Ajax - Getafe"
   ],
-  "pct": {
-   "f": "2026-12-12",
-   "p": [
-    [31,34,35],
-    [78,15,7],
-    [5,4,91],
-    [79,14,7],
-    [82,12,6],
-    [25,34,41],
-    [75,17,8],
-    [39,34,27],
-    [27,30,43],
-    [60,27,13],
-    [5,4,91],
-    [5,8,87],
-    [17,25,58],
-    [56,27,17]
-   ],
-   "pl": [
-    [2,5,19,74],
-    [46,46,6,2]
-   ]
-  },
   "rec": {
-   "j": 27,
-   "f": "2026-12-06",
-   "v": 3162557.25
+   "j": 28,
+   "f": "2026-12-09",
+   "v": 842426.25
   }
  },
  "quinigol": {
-  "j": 31,
-  "f": "2026-12-13",
-  "hasta": "2026-12-13",
+  "j": 32,
+  "f": "2026-12-16",
+  "hasta": "2026-12-16",
   "m": [
-   "Levante - Alavés",
-   "Málaga - Barcelona",
-   "Betis - Racing Santander",
-   "At. Madrid - Valencia",
-   "Deportivo - Athletic Club",
-   "Real Madrid - Osasuna"
-  ],
-  "pct": {
-   "f": "2026-12-12",
-   "p": [
-    [
-     [16,50,26,8],
-     [17,46,30,7]
-    ],
-    [
-     [49,38,9,4],
-     [5,7,13,75]
-    ],
-    [
-     [5,17,43,35],
-     [28,50,17,5]
-    ],
-    [
-     [5,17,42,36],
-     [39,46,12,3]
-    ],
-    [
-     [16,53,25,6],
-     [11,41,36,12]
-    ],
-    [
-     [4,7,19,70],
-     [45,43,8,4]
-    ]
-   ]
-  }
+   "Antequera Cf - Villarreal",
+   "R. Zaragoza - Barcelona",
+   "Arosa Sc - At. Madrid",
+   "Mirandés - Deportivo",
+   "Granada - Athletic Club",
+   "R. Ávila - Real Madrid"
+  ]
  }
 }

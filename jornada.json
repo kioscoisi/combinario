@@ -1,94 +1,42 @@
 {
  "quiniela": {
-  "j": 30,
-  "f": "2026-12-16",
-  "hasta": "2026-12-16",
+  "j": 31,
+  "f": "2026-12-20",
+  "hasta": "2026-12-20",
   "m": [
-   "Antequera Cf - Villarreal",
-   "R. Zaragoza - Barcelona",
-   "Fc Cartagena - Sevilla",
-   "Castellón - Albacete",
-   "Arosa Sc - At. Madrid",
-   "Cf Rayo Majadahonda - Osasuna",
-   "Sant Andreu - Valencia",
-   "Mirandés - Deportivo",
-   "Cádiz - Sporting",
-   "Granada - Athletic Club",
-   "R. Ávila - Real Madrid",
-   "Panathinaikos - Brighton",
-   "Atalanta - Mjallby",
-   "Gent - Brann",
-   "Ajax - Getafe"
+   "Sevilla - Racing Santander",
+   "Valencia - Espanyol",
+   "Osasuna - Villarreal",
+   "Barcelona - Real Sociedad",
+   "Rayo Vallecano - Málaga",
+   "Celta - At. Madrid",
+   "Alavés - Elche",
+   "Deportivo - Real Madrid",
+   "Burgos - Girona",
+   "Castellón - Granada",
+   "Ceuta - Eibar",
+   "Sabadell - Las Palmas",
+   "Sporting - Leganés",
+   "Tenerife - R. Oviedo",
+   "Athletic Club - Betis"
   ],
-  "pct": {
-   "f": "2026-12-16",
-   "p": [
-    [9,8,83],
-    [8,6,86],
-    [12,13,75],
-    [68,17,15],
-    [8,5,87],
-    [14,17,69],
-    [15,15,70],
-    [24,21,55],
-    [40,26,34],
-    [18,16,66],
-    [6,5,89],
-    [27,29,44],
-    [83,11,6],
-    [54,27,19]
-   ],
-   "pl": [
-    [4,14,38,44],
-    [43,43,10,4]
-   ]
-  },
   "rec": {
-   "j": 28,
-   "f": "2026-12-09",
-   "v": 842426.25
+   "j": 29,
+   "f": "2026-12-13",
+   "v": 3595319.25
   }
  },
  "quinigol": {
-  "j": 32,
-  "f": "2026-12-16",
-  "hasta": "2026-12-16",
+  "j": 33,
+  "f": "2026-12-20",
+  "hasta": "2026-12-20",
   "m": [
-   "Antequera Cf - Villarreal",
-   "R. Zaragoza - Barcelona",
-   "Arosa Sc - At. Madrid",
-   "Mirandés - Deportivo",
-   "Granada - Athletic Club",
-   "R. Ávila - Real Madrid"
-  ],
-  "pct": {
-   "f": "2026-12-16",
-   "p": [
-    [
-     [42,43,11,4],
-     [5,10,26,59]
-    ],
-    [
-     [44,39,12,5],
-     [5,7,12,76]
-    ],
-    [
-     [57,32,7,4],
-     [4,8,21,67]
-    ],
-    [
-     [20,50,23,7],
-     [8,27,39,26]
-    ],
-    [
-     [27,51,17,5],
-     [7,21,41,31]
-    ],
-    [
-     [62,28,6,4],
-     [4,6,10,80]
-    ]
-   ]
-  }
+   "Sevilla - Racing Santander",
+   "Valencia - Espanyol",
+   "Osasuna - Villarreal",
+   "Barcelona - Real Sociedad",
+   "Celta - At. Madrid",
+   "Deportivo - Real Madrid"
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:48+01:00",
+ "actualizado": "2026-12-18T07:34+01:00",
  "fuente": "Loterías y Apuestas del Estado (web oficial, leída desde el navegador del punto de venta)",
  "botes": {
   "primitiva": {
@@ -31,7 +31,7 @@
    "f": "2026-12-20"
   },
   "quinigol": {
-   "n": 0,
+   "n": 25000,
    "f": "2026-12-20"
   },
   "quintuple": {
@@ -11270,6 +11270,130 @@
  "resq": {
   "quiniela": [
    {
+    "ymd": "2026-12-16",
+    "j": 30,
+    "s": [
+     "X",
+     "2",
+     "X",
+     "1",
+     "2",
+     "1",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "X",
+     "1",
+     "1",
+     "1-2"
+    ],
+    "m": [
+     [
+      "Antequera Cf",
+      "Villarreal",
+      "1-1"
+     ],
+     [
+      "R. Zaragoza",
+      "Barcelona",
+      "0-3"
+     ],
+     [
+      "Fc Cartagena",
+      "Sevilla",
+      "1-1"
+     ],
+     [
+      "Castellón",
+      "Albacete",
+      "3-1"
+     ],
+     [
+      "Arosa Sc",
+      "At. Madrid",
+      "0-5"
+     ],
+     [
+      "Cf Rayo Majadahonda",
+      "Osasuna",
+      "2-1"
+     ],
+     [
+      "Sant Andreu",
+      "Valencia",
+      "1-2"
+     ],
+     [
+      "Mirandés",
+      "Deportivo",
+      "1-2"
+     ],
+     [
+      "Cádiz",
+      "Sporting",
+      "2-4"
+     ],
+     [
+      "Granada",
+      "Athletic Club",
+      "0-6"
+     ],
+     [
+      "R. Ávila",
+      "Real Madrid",
+      "1-3"
+     ],
+     [
+      "Panathinaikos",
+      "Brighton",
+      "1-1"
+     ],
+     [
+      "Atalanta",
+      "Mjallby",
+      "4-0"
+     ],
+     [
+      "Gent",
+      "Brann",
+      "2-0"
+     ],
+     [
+      "Ajax",
+      "Getafe",
+      "1-2"
+     ]
+    ],
+    "prem": [
+     {
+      "t": "Pleno al 15",
+      "p": 0
+     },
+     {
+      "t": "1ª (14 Aciertos)",
+      "p": 29983.56
+     },
+     {
+      "t": "2ª (13 Aciertos)",
+      "p": 468.49
+     },
+     {
+      "t": "3ª (12 Aciertos)",
+      "p": 25.3
+     },
+     {
+      "t": "4ª (11 Aciertos)",
+      "p": 2.64
+     },
+     {
+      "t": "5ª (10 Aciertos)",
+      "p": 0
+     }
+    ]
+   },
+   {
     "ymd": "2026-12-13",
     "j": 29,
     "s": [
@@ -13459,6 +13583,72 @@
    }
   ],
   "quinigol": [
+   {
+    "ymd": "2026-12-16",
+    "j": 32,
+    "s": [
+     "1-1",
+     "0-M",
+     "0-M",
+     "1-2",
+     "0-M",
+     "1-M"
+    ],
+    "m": [
+     [
+      "Antequera Cf",
+      "Villarreal",
+      "1-1"
+     ],
+     [
+      "R. Zaragoza",
+      "Barcelona",
+      "0-3"
+     ],
+     [
+      "Arosa Sc",
+      "At. Madrid",
+      "0-5"
+     ],
+     [
+      "Mirandés",
+      "Deportivo",
+      "1-2"
+     ],
+     [
+      "Granada",
+      "Athletic Club",
+      "0-6"
+     ],
+     [
+      "R. Ávila",
+      "Real Madrid",
+      "1-3"
+     ]
+    ],
+    "prem": [
+     {
+      "t": "1ª (6 Aciertos)",
+      "p": 59474.2
+     },
+     {
+      "t": "2ª (5 Aciertos)",
+      "p": 128.64
+     },
+     {
+      "t": "3ª (4 Aciertos)",
+      "p": 10.72
+     },
+     {
+      "t": "4ª (3 Aciertos)",
+      "p": 0
+     },
+     {
+      "t": "5ª (2 Aciertos)",
+      "p": 0
+     }
+    ]
+   },
    {
     "ymd": "2026-12-13",
     "j": 31,
@@ -15672,10 +15862,6 @@
  "cierres": {
   "primitiva": [
    {
-    "f": "2026-12-17",
-    "c": "2026-12-17 21:15"
-   },
-   {
     "f": "2026-12-19",
     "c": "2026-12-19 21:15"
    },
@@ -15694,12 +15880,12 @@
   ],
   "bonoloto": [
    {
-    "f": "2026-12-17",
-    "c": "2026-12-17 21:00"
-   },
-   {
     "f": "2026-12-18",
     "c": "2026-12-18 21:00"
+   },
+   {
+    "f": "2026-12-19",
+    "c": "2026-12-19 21:00"
    },
    {
     "f": "2026-12-21",
@@ -15743,10 +15929,6 @@
    }
   ],
   "eurodreams": [
-   {
-    "f": "2026-12-17",
-    "c": "2026-12-17 20:30"
-   },
    {
     "f": "2026-12-21",
     "c": "2026-12-21 20:30"

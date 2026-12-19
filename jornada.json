@@ -1,48 +1,25 @@
 {
  "quiniela": {
-  "j": 31,
-  "f": "2026-12-20",
-  "hasta": "2026-12-20",
+  "j": 32,
+  "f": "2026-12-27",
+  "hasta": "2026-12-27",
   "m": [
-   "Sevilla - Racing Santander",
-   "Valencia - Espanyol",
-   "Osasuna - Villarreal",
-   "Barcelona - Real Sociedad",
-   "Rayo Vallecano - Málaga",
-   "Celta - At. Madrid",
-   "Alavés - Elche",
-   "Deportivo - Real Madrid",
-   "Burgos - Girona",
-   "Castellón - Granada",
-   "Ceuta - Eibar",
-   "Sabadell - Las Palmas",
-   "Sporting - Leganés",
-   "Tenerife - R. Oviedo",
-   "Athletic Club - Betis"
+   "Aston Villa - Leeds",
+   "Everton - Sunderland",
+   "Fulham - Brighton",
+   "Ipswich Town - Brentford",
+   "Tottenham - Bournemouth",
+   "Hull City - Liverpool",
+   "Newcastle - Manchester City",
+   "Coventry - Chelsea",
+   "Manchester United - Nottingham Forest",
+   "Celtic - Motherwell",
+   "Dundee - St. Mirren",
+   "Falkirk - Dundee United",
+   "St. Johnstone - Aberdeen",
+   "Kilmarnock - Rangers",
+   "Crystal Palace - Arsenal"
   ],
-  "pct": {
-   "f": "2026-12-19",
-   "p": [
-    [69,20,11],
-    [52,32,16],
-    [20,30,50],
-    [90,6,4],
-    [76,14,10],
-    [11,19,70],
-    [69,22,9],
-    [6,7,87],
-    [35,36,29],
-    [74,17,9],
-    [14,23,63],
-    [30,37,33],
-    [63,25,12],
-    [42,34,24]
-   ],
-   "pl": [
-    [5,45,42,8],
-    [8,44,38,10]
-   ]
-  },
   "rec": {
    "j": 29,
    "f": "2026-12-13",
@@ -50,45 +27,16 @@
   }
  },
  "quinigol": {
-  "j": 33,
-  "f": "2026-12-20",
-  "hasta": "2026-12-20",
+  "j": 34,
+  "f": "2026-12-26",
+  "hasta": "2026-12-26",
   "m": [
-   "Sevilla - Racing Santander",
-   "Valencia - Espanyol",
-   "Osasuna - Villarreal",
-   "Barcelona - Real Sociedad",
-   "Celta - At. Madrid",
-   "Deportivo - Real Madrid"
-  ],
-  "pct": {
-   "f": "2026-12-19",
-   "p": [
-    [
-     [7,27,46,20],
-     [23,52,20,5]
-    ],
-    [
-     [11,44,36,9],
-     [24,52,19,5]
-    ],
-    [
-     [17,58,20,5],
-     [11,33,41,15]
-    ],
-    [
-     [4,8,17,71],
-     [31,49,15,5]
-    ],
-    [
-     [28,52,15,5],
-     [7,26,44,23]
-    ],
-    [
-     [33,51,12,4],
-     [4,10,25,61]
-    ]
-   ]
-  }
+   "Aston Villa - Leeds",
+   "Everton - Sunderland",
+   "Fulham - Brighton",
+   "Ipswich Town - Brentford",
+   "Tottenham - Bournemouth",
+   "Hull City - Liverpool"
+  ]
  }
 }

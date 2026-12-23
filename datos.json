@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:29+01:00",
+ "actualizado": "2026-12-23T22:28+01:00",
  "fuente": "Loterías y Apuestas del Estado (web oficial, leída desde el navegador del punto de venta)",
  "botes": {
   "primitiva": {
@@ -7,8 +7,8 @@
    "f": "2026-12-24"
   },
   "bonoloto": {
-   "n": 1100000,
-   "f": "2026-12-23"
+   "n": 1600000,
+   "f": "2026-12-24"
   },
   "euromillones": {
    "n": 54000000,
@@ -2151,6 +2151,46 @@
    }
   ],
   "bonoloto": [
+   {
+    "ymd": "2026-12-23",
+    "main": [
+     13,
+     27,
+     29,
+     35,
+     40,
+     44
+    ],
+    "comp": 49,
+    "reint": 0,
+    "x": [],
+    "prem": [
+     {
+      "t": "1ª (6 Aciertos)",
+      "p": 0
+     },
+     {
+      "t": "2ª (5 Aciertos + C)",
+      "p": 92793.96
+     },
+     {
+      "t": "3ª (5 Aciertos)",
+      "p": 859.2
+     },
+     {
+      "t": "4ª (4 Aciertos)",
+      "p": 26.02
+     },
+     {
+      "t": "5ª (3 Aciertos)",
+      "p": 4
+     },
+     {
+      "t": "Reintegro",
+      "p": 0.5
+     }
+    ]
+   },
    {
     "ymd": "2026-12-22",
     "main": [
@@ -15872,14 +15912,6 @@
  },
  "lnac": [
   {
-   "f": "2026-12-22",
-   "n": "102",
-   "nom": "SORTEO EXTRAORDINARIO DE NAVIDAD",
-   "p": 20,
-   "a": "2026-07-03 00:00",
-   "c": "2026-12-21 23:45"
-  },
-  {
    "f": "2026-12-24",
    "n": "103",
    "nom": "SORTEO DEL JUEVES",
@@ -16015,8 +16047,8 @@
   ],
   "quintuple": [
    {
-    "f": "2026-12-20",
-    "c": "2026-12-20 11:30"
+    "f": "2026-12-27",
+    "c": "2026-12-27 11:30"
    }
   ]
  }

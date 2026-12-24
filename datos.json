@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:28+01:00",
+ "actualizado": "2026-12-24T08:50+01:00",
  "fuente": "Loterías y Apuestas del Estado (web oficial, leída desde el navegador del punto de venta)",
  "botes": {
   "primitiva": {
@@ -15839,12 +15839,12 @@
   ],
   "bonoloto": [
    {
-    "f": "2026-12-23",
-    "c": "2026-12-23 21:00"
-   },
-   {
     "f": "2026-12-24",
     "c": "2026-12-24 19:00"
+   },
+   {
+    "f": "2026-12-25",
+    "c": "2026-12-25 21:00"
    }
   ],
   "euromillones": [

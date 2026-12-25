@@ -1,395 +1,395 @@
 WEBVTT
 
 1
-00:00:00.350 --> 00:00:02.080
+00:00:04.850 --> 00:00:06.580
 Marco 8 números en La Primitiva.
 
 2
-00:00:02.400 --> 00:00:04.389
+00:00:06.900 --> 00:00:08.889
 ¿Por qué me cobran 28 euros, y no 8?
 
 3
-00:00:04.709 --> 00:00:05.984
+00:00:09.209 --> 00:00:10.484
 ¿Y qué aciertos me garantiza?
 
 4
-00:00:06.304 --> 00:00:09.093
+00:00:10.804 --> 00:00:13.593
 Vamos a verlo desde cero, aunque no
 sepas nada de combinaciones.
 
 5
-00:00:09.413 --> 00:00:13.166
+00:00:13.913 --> 00:00:17.666
 Y una cosa antes de nada: combinar no hace
 que una apuesta tenga más suerte que
 
 6
-00:00:13.166 --> 00:00:13.401
+00:00:17.666 --> 00:00:17.901
 otra.
 
 7
-00:00:13.721 --> 00:00:15.789
+00:00:18.221 --> 00:00:20.289
 Sirve para saber qué juegas
 y cuánto te cuesta.
 
 8
-00:00:17.439 --> 00:00:18.702
+00:00:21.939 --> 00:00:23.202
 Vamos con La Primitiva.
 
 9
-00:00:19.022 --> 00:00:22.034
+00:00:23.522 --> 00:00:26.534
 Hay 49 números, y una
 apuesta son 6 de ellos.
 
 10
-00:00:22.354 --> 00:00:23.054
+00:00:26.854 --> 00:00:27.554
 Cuesta 1 euro.
 
 11
-00:00:23.374 --> 00:00:24.886
+00:00:27.874 --> 00:00:29.386
 En el sorteo salen 6 números.
 
 12
-00:00:25.206 --> 00:00:28.790
+00:00:29.706 --> 00:00:33.290
 Los que coinciden con los tuyos son tus
 aciertos, y hay premio a partir de 3.
 
 13
-00:00:29.640 --> 00:00:33.146
+00:00:34.140 --> 00:00:37.646
 ¿Cuántos grupos distintos de 6
 números se pueden hacer con 49?
 
 14
-00:00:33.466 --> 00:00:34.398
+00:00:37.966 --> 00:00:38.898
 Casi 14 millones.
 
 15
-00:00:34.718 --> 00:00:36.445
+00:00:39.218 --> 00:00:40.945
 Tu apuesta es uno solo de todos esos.
 
 16
-00:00:38.094 --> 00:00:39.506
+00:00:42.594 --> 00:00:44.006
 Olvida la lotería un momento.
 
 17
-00:00:39.826 --> 00:00:42.231
+00:00:44.326 --> 00:00:46.731
 Ana, Luis, Marta y Juan van a
 pasear de dos en dos.
 
 18
-00:00:42.551 --> 00:00:44.247
+00:00:47.051 --> 00:00:48.747
 ¿Cuántas parejas distintas pueden hacer?
 
 19
-00:00:44.567 --> 00:00:48.510
+00:00:49.067 --> 00:00:53.010
 Ana con Luis, Ana con Marta, Ana con Juan,
 Luis con Marta, Luis con Juan, y Marta
 
 20
-00:00:48.510 --> 00:00:48.942
+00:00:53.010 --> 00:00:53.442
 con Juan.
 
 21
-00:00:49.262 --> 00:00:49.747
+00:00:53.762 --> 00:00:54.247
 Seis.
 
 22
-00:00:50.067 --> 00:00:53.341
+00:00:54.567 --> 00:00:57.841
 Ana con Luis y Luis con Ana es la
 misma pareja: el orden da igual.
 
 23
-00:00:53.661 --> 00:00:57.090
+00:00:58.161 --> 00:01:01.590
 Eso es combinar: hacer todos los grupos
 posibles, sin repetir ninguno.
 
 24
-00:00:58.740 --> 00:01:00.082
+00:01:03.240 --> 00:01:04.582
 Volvemos a La Primitiva.
 
 25
-00:01:00.402 --> 00:01:03.950
+00:01:04.902 --> 00:01:08.450
 Imagina que te gustan 8 números, pero
 en una apuesta solo caben 6.
 
 26
-00:01:04.270 --> 00:01:04.870
+00:01:08.770 --> 00:01:09.370
 ¿Qué se hace?
 
 27
-00:01:05.190 --> 00:01:07.318
+00:01:09.690 --> 00:01:11.818
 Repartir los 8 en varias apuestas de 6.
 
 28
-00:01:07.638 --> 00:01:10.741
+00:01:12.138 --> 00:01:15.241
 Fíjate: cada apuesta usa 6
 números y deja 2 fuera.
 
 29
-00:01:11.061 --> 00:01:13.963
+00:01:15.561 --> 00:01:18.463
 Con 8 números hay 28 parejas que
 se pueden dejar fuera.
 
 30
-00:01:14.283 --> 00:01:15.813
+00:01:18.783 --> 00:01:20.313
 Por eso salen 28 apuestas.
 
 31
-00:01:16.133 --> 00:01:18.092
+00:01:20.633 --> 00:01:22.592
 A 1 euro cada una, son 28 euros.
 
 32
-00:01:18.942 --> 00:01:21.047
+00:01:23.442 --> 00:01:25.547
 Jugarlas todas se llama
 hacer una múltiple.
 
 33
-00:01:21.367 --> 00:01:24.529
+00:01:25.867 --> 00:01:29.029
 Y la lista con todas las apuestas,
 una a una, se llama desarrollo.
 
 34
-00:01:26.179 --> 00:01:27.461
+00:01:30.679 --> 00:01:31.961
 ¿Qué te garantiza la múltiple?
 
 35
-00:01:27.781 --> 00:01:32.511
+00:01:32.281 --> 00:01:37.011
 Si los 6 números que salen están entre tus 8,
 tienes garantizada una apuesta de 6
 
 36
-00:01:32.511 --> 00:01:34.125
+00:01:37.011 --> 00:01:38.625
 aciertos, 12 de 5 y 15 de 4.
 
 37
-00:01:34.445 --> 00:01:39.686
+00:01:38.945 --> 00:01:44.186
 Si salen 5 de tus números, tienes 3
 apuestas de 5 aciertos, 15 de 4 y 10 de 3.
 
 38
-00:01:40.006 --> 00:01:43.938
+00:01:44.506 --> 00:01:48.438
 Y si salen 4, tienes 6 apuestas
 de 4 aciertos y 16 de 3.
 
 39
-00:01:44.788 --> 00:01:49.027
+00:01:49.288 --> 00:01:53.527
 Pero ojo: si solo salen 2 de tus números,
 o menos, ninguna apuesta llega a 3
 
 40
-00:01:49.027 --> 00:01:49.522
+00:01:53.527 --> 00:01:54.022
 aciertos.
 
 41
-00:01:49.842 --> 00:01:53.602
+00:01:54.342 --> 00:01:58.102
 Y eso es lo normal: pasa, de media,
 en 95 de cada 100 sorteos.
 
 42
-00:01:55.252 --> 00:01:56.304
+00:01:59.752 --> 00:02:00.804
 Ahora mira el precio.
 
 43
-00:01:56.624 --> 00:01:58.153
+00:02:01.124 --> 00:02:02.653
 Con 7 números son 7 euros.
 
 44
-00:01:58.473 --> 00:01:59.872
+00:02:02.973 --> 00:02:04.372
 Con 8, 28.
 
 45
-00:02:00.192 --> 00:02:01.598
+00:02:04.692 --> 00:02:06.098
 Con 9 ya son 84.
 
 46
-00:02:01.918 --> 00:02:03.451
+00:02:06.418 --> 00:02:07.951
 Y con 10, 210 euros.
 
 47
-00:02:03.771 --> 00:02:07.463
+00:02:08.271 --> 00:02:11.963
 Por eso casi nadie juega todas las
 combinaciones, y hay dos maneras de quitar
 
 48
-00:02:07.463 --> 00:02:07.889
+00:02:11.963 --> 00:02:12.389
 apuestas.
 
 49
-00:02:08.739 --> 00:02:13.058
+00:02:13.239 --> 00:02:17.558
 Con la reducida juegas menos apuestas y, si
 aciertas tus números, te garantiza unos
 
 50
-00:02:13.058 --> 00:02:13.521
+00:02:17.558 --> 00:02:18.021
 aciertos.
 
 51
-00:02:13.841 --> 00:02:17.122
+00:02:18.341 --> 00:02:21.622
 Con la condicionada juegas solo las
 apuestas que cumplen lo que tú dices.
 
 52
-00:02:17.442 --> 00:02:18.877
+00:02:21.942 --> 00:02:23.377
 De eso va el resto de la serie.
 
 53
-00:02:20.527 --> 00:02:22.244
+00:02:25.027 --> 00:02:26.744
 En la Quiniela se cuenta de otra manera.
 
 54
-00:02:22.564 --> 00:02:26.872
+00:02:27.064 --> 00:02:31.372
 Son 14 partidos y en cada uno pones un
 signo: 1 si gana el de casa, equis si
 
 55
-00:02:26.872 --> 00:02:28.606
+00:02:31.372 --> 00:02:33.106
 empatan, 2 si gana el de fuera.
 
 56
-00:02:28.926 --> 00:02:33.659
+00:02:33.426 --> 00:02:38.159
 Los 14 signos juntos son una columna, que
 es una apuesta, y vale 75 céntimos.
 
 57
-00:02:34.509 --> 00:02:35.436
+00:02:39.009 --> 00:02:39.936
 ¿Dudas en un partido?
 
 58
-00:02:35.756 --> 00:02:37.427
+00:02:40.256 --> 00:02:41.927
 Puedes marcar dos signos: es un doble.
 
 59
-00:02:37.747 --> 00:02:38.923
+00:02:42.247 --> 00:02:43.423
 O los tres: es un triple.
 
 60
-00:02:39.243 --> 00:02:42.653
+00:02:43.743 --> 00:02:47.153
 Y entonces se multiplica: cada
 doble, por 2; cada triple, por 3.
 
 61
-00:02:42.973 --> 00:02:48.420
+00:02:47.473 --> 00:02:52.920
 Con dos dobles y dos triples son 2 por 2
 por 3 por 3: 36 columnas, 27 euros.
 
 62
-00:02:50.070 --> 00:02:51.778
+00:02:54.570 --> 00:02:56.278
 Estas cuentas no las tienes que hacer tú.
 
 63
-00:02:52.098 --> 00:02:56.642
+00:02:56.598 --> 00:03:01.142
 En Combinario entras en La Primitiva,
 eliges Múltiple y tocas el círculo de 8
 
 64
-00:02:56.642 --> 00:02:58.797
+00:03:01.142 --> 00:03:03.297
 números: te dice que son 28 apuestas.
 
 65
-00:02:59.117 --> 00:03:04.372
+00:03:03.617 --> 00:03:08.872
 Marcas tus 8 números, pulsas Añadir múltiple y
 ves el total: 28 apuestas, 28 euros.
 
 66
-00:03:04.692 --> 00:03:06.025
+00:03:09.192 --> 00:03:10.525
 Lo sabes antes de pagar nada.
 
 67
-00:03:06.345 --> 00:03:07.676
+00:03:10.845 --> 00:03:12.176
 La app solo prepara la jugada.
 
 68
-00:03:07.996 --> 00:03:10.395
+00:03:12.496 --> 00:03:14.895
 La apuesta se valida, y se
 paga, en un punto de venta.
 
 69
-00:03:12.046 --> 00:03:13.579
+00:03:16.546 --> 00:03:18.079
 Comprobamos un boleto de ejemplo.
 
 70
-00:03:13.899 --> 00:03:18.362
+00:03:18.399 --> 00:03:22.862
 Salen el 9, el 13, el 22, el
 30, el 41 y el 47.
 
 71
-00:03:18.682 --> 00:03:21.525
+00:03:23.182 --> 00:03:26.025
 Tú tenías tres: el 9, el 22 y el 41.
 
 72
-00:03:22.375 --> 00:03:26.804
+00:03:26.875 --> 00:03:31.304
 Miramos una apuesta: 4, 9,
 15, 22, 28 y 41.
 
 73
-00:03:27.124 --> 00:03:29.145
+00:03:31.624 --> 00:03:33.645
 Lleva los tres: 3 aciertos, tiene premio.
 
 74
-00:03:29.465 --> 00:03:32.844
+00:03:33.965 --> 00:03:37.344
 Otra: 4, 9, 15, 22, 28 y 33.
 
 75
-00:03:33.164 --> 00:03:35.590
+00:03:37.664 --> 00:03:40.090
 Le falta el 41: 2 aciertos, sin premio.
 
 76
-00:03:35.910 --> 00:03:37.056
+00:03:40.410 --> 00:03:41.556
 Y así con las 28.
 
 77
-00:03:37.376 --> 00:03:39.969
+00:03:41.876 --> 00:03:44.469
 En total, 10 con 3
 aciertos y 18 sin premio.
 
 78
-00:03:40.289 --> 00:03:43.004
+00:03:44.789 --> 00:03:47.504
 La app lo comprueba por ti: lo
 verás en el último vídeo.
 
 79
-00:03:44.654 --> 00:03:45.643
+00:03:49.154 --> 00:03:50.143
 Quédate con tres ideas.
 
 80
-00:03:45.963 --> 00:03:48.148
+00:03:50.463 --> 00:03:52.648
 Una apuesta de La Primitiva son 6 números.
 
 81
-00:03:48.468 --> 00:03:51.257
+00:03:52.968 --> 00:03:55.757
 Combinar es hacer todos los grupos
 posibles con los que has elegido.
 
 82
-00:03:51.577 --> 00:03:54.659
+00:03:56.077 --> 00:03:59.159
 Y cuantos más números marcas, más
 apuestas salen y más cuesta.
 
 83
-00:03:54.979 --> 00:03:59.339
+00:03:59.479 --> 00:04:03.839
 En el próximo vídeo, qué es una reducida: cómo
 jugar tus números con menos apuestas,
 
 84
-00:03:59.339 --> 00:04:00.314
+00:04:03.839 --> 00:04:04.814
 y qué te garantiza.
 
 85
-00:04:01.964 --> 00:04:03.539
+00:04:06.464 --> 00:04:08.039
 La ludopatía es un riesgo del juego.
 
 86
-00:04:03.859 --> 00:04:05.772
+00:04:08.359 --> 00:04:10.272
 Más información en juego seguro punto es.
 
 87
-00:04:06.092 --> 00:04:07.800
+00:04:10.592 --> 00:04:12.300
 Solo para mayores de 18 años.
 
 88
-00:04:08.120 --> 00:04:12.347
+00:04:12.620 --> 00:04:16.847
 Combinario es una aplicación
 independiente: no tiene relación con Loterías y
 
 89
-00:04:12.347 --> 00:04:14.543
+00:04:16.847 --> 00:04:19.043
 Apuestas del Estado y no vende apuestas.

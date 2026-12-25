@@ -1,186 +1,186 @@
 WEBVTT
 
 1
-00:00:00.350 --> 00:00:01.805
+00:00:04.850 --> 00:00:06.305
 Cinco triples y cuatro dobles.
 
 2
-00:00:02.125 --> 00:00:06.885
+00:00:06.625 --> 00:00:11.385
 Enteros son 3.888 columnas: 2.916 euros.
 
 3
-00:00:07.205 --> 00:00:11.321
+00:00:11.705 --> 00:00:15.821
 Hasta ahora has visto dos maneras de quitar
 columnas: reducir y poner condiciones.
 
 4
-00:00:11.641 --> 00:00:16.923
+00:00:16.141 --> 00:00:21.423
 En la app puedes usar las dos a la vez, y esta
 Quiniela se queda en 36 columnas: 27
 
 5
-00:00:16.923 --> 00:00:17.300
+00:00:21.423 --> 00:00:21.800
 euros.
 
 6
-00:00:18.950 --> 00:00:23.706
+00:00:23.450 --> 00:00:28.206
 Si solo reduces y pides asegurar 13, la
 app lo hace con 384 columnas.
 
 7
-00:00:24.026 --> 00:00:28.160
+00:00:28.526 --> 00:00:32.660
 Son 288 euros: mucho menos que la
 entera, pero sigue siendo mucho.
 
 8
-00:00:29.809 --> 00:00:34.240
+00:00:34.309 --> 00:00:38.740
 Ahora añadimos una idea: entre 4 y 5 variantes
 en toda la Quiniela, contando equis y
 
 9
-00:00:34.240 --> 00:00:34.553
+00:00:38.740 --> 00:00:39.053
 doses.
 
 10
-00:00:34.873 --> 00:00:39.144
+00:00:39.373 --> 00:00:43.644
 En el 3 y en el 9 has puesto equis o 2, y en
 el 12, un 2, así que ahí ya hay tres
 
 11
-00:00:39.144 --> 00:00:39.561
+00:00:43.644 --> 00:00:44.061
 seguras.
 
 12
-00:00:39.881 --> 00:00:41.024
+00:00:44.381 --> 00:00:45.524
 Falta una o dos más.
 
 13
-00:00:41.344 --> 00:00:46.399
+00:00:45.844 --> 00:00:50.899
 Con esa condición, de los 3.888
 resultados quedan 292.
 
 14
-00:00:48.050 --> 00:00:50.610
+00:00:52.550 --> 00:00:55.110
 Y esos 292 son los que la app reduce.
 
 15
-00:00:50.930 --> 00:00:54.106
+00:00:55.430 --> 00:00:58.606
 Con 36 columnas llega a todos
 con 13 aciertos o más.
 
 16
-00:00:54.426 --> 00:00:55.307
+00:00:58.926 --> 00:00:59.807
 27 euros.
 
 17
-00:00:56.956 --> 00:00:59.396
+00:01:01.456 --> 00:01:03.896
 Fíjate bien, porque aquí la
 garantía tiene dos partes.
 
 18
-00:00:59.716 --> 00:01:04.726
+00:01:04.216 --> 00:01:09.226
 Si aciertas todos tus signos y además salen 4
 o 5 variantes, tienes garantizada una
 
 19
-00:01:04.726 --> 00:01:05.084
+00:01:09.226 --> 00:01:09.584
 de 13.
 
 20
-00:01:05.404 --> 00:01:08.907
+00:01:09.904 --> 00:01:13.407
 Y además te puede entrar el 14, en 1
 de cada 8 de esos resultados.
 
 21
-00:01:09.227 --> 00:01:12.078
+00:01:13.727 --> 00:01:16.578
 Está comprobado con los 292, uno a uno.
 
 22
-00:01:13.729 --> 00:01:16.396
+00:01:18.229 --> 00:01:20.896
 En la app: La Quiniela,
 Propia, y pones tus signos.
 
 23
-00:01:16.716 --> 00:01:18.178
+00:01:21.216 --> 00:01:22.678
 En Asegurar al menos, el 13.
 
 24
-00:01:18.498 --> 00:01:21.480
+00:01:22.998 --> 00:01:25.980
 Abres Filtros, enciendes
 Variantes y pones de 4 a 5.
 
 25
-00:01:21.800 --> 00:01:22.744
+00:01:26.300 --> 00:01:27.244
 Y pulsas Calcular.
 
 26
-00:01:23.064 --> 00:01:26.128
+00:01:27.564 --> 00:01:30.628
 36 columnas, 27 euros, en
 cinco códigos QR.
 
 27
-00:01:27.777 --> 00:01:31.857
+00:01:32.277 --> 00:01:36.357
 Un resultado de ejemplo: equis en el 3 y
 en el 9, y 2 en el 11 y en el 12.
 
 28
-00:01:32.176 --> 00:01:34.724
+00:01:36.676 --> 00:01:39.224
 Son cuatro variantes: se
 cumple la condición.
 
 29
-00:01:35.044 --> 00:01:36.355
+00:01:39.544 --> 00:01:40.855
 Y todo está entre tus signos.
 
 30
-00:01:36.675 --> 00:01:40.188
+00:01:41.175 --> 00:01:44.688
 Repasamos las 36 columnas y ahí
 está la de 13 garantizada.
 
 31
-00:01:41.838 --> 00:01:42.641
+00:01:46.338 --> 00:01:47.141
 Quédate con esto.
 
 32
-00:01:42.961 --> 00:01:46.677
+00:01:47.461 --> 00:01:51.177
 Tú pones los signos, la condición y lo que
 quieres asegurar, y la app busca las
 
 33
-00:01:46.677 --> 00:01:47.095
+00:01:51.177 --> 00:01:51.595
 columnas.
 
 34
-00:01:47.415 --> 00:01:50.537
+00:01:51.915 --> 00:01:55.037
 La garantía vale si aciertas tus
 signos y se cumple la condición.
 
 35
-00:01:50.857 --> 00:01:52.406
+00:01:55.357 --> 00:01:56.906
 Con esto terminamos la Quiniela.
 
 36
-00:01:52.726 --> 00:01:55.712
+00:01:57.226 --> 00:02:00.212
 En el próximo vídeo empezamos con
 la Primitiva y el Bonoloto.
 
 37
-00:01:57.362 --> 00:01:59.019
+00:02:01.862 --> 00:02:03.519
 La ludopatía es un riesgo del juego.
 
 38
-00:01:59.339 --> 00:02:01.228
+00:02:03.839 --> 00:02:05.728
 Más información en juego seguro punto es.
 
 39
-00:02:01.548 --> 00:02:03.345
+00:02:06.048 --> 00:02:07.845
 Solo para mayores de 18 años.
 
 40
-00:02:03.665 --> 00:02:07.912
+00:02:08.165 --> 00:02:12.412
 Combinario es una aplicación
 independiente: no tiene relación con Loterías y
 
 41
-00:02:07.912 --> 00:02:10.118
+00:02:12.412 --> 00:02:14.618
 Apuestas del Estado y no vende apuestas.

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T21:52+01:00",
+ "actualizado": "2026-12-27T22:22+01:00",
  "fuente": "Loterías y Apuestas del Estado (web oficial, leída desde el navegador del punto de venta)",
  "botes": {
   "primitiva": {
@@ -15,7 +15,7 @@
    "f": "2026-12-29"
   },
   "gordo": {
-   "n": 0,
+   "n": 27500000,
    "f": "2027-01-03"
   },
   "eurodreams": {
@@ -8341,7 +8341,44 @@
     "x": [
      1
     ],
-    "prem": []
+    "prem": [
+     {
+      "t": "1ª (5 + 1)",
+      "p": 0
+     },
+     {
+      "t": "2ª (5 + 0)",
+      "p": 0
+     },
+     {
+      "t": "3ª (4 + 1)",
+      "p": 9533.95
+     },
+     {
+      "t": "4ª (4 + 0)",
+      "p": 196.24
+     },
+     {
+      "t": "5ª (3 + 1)",
+      "p": 53.03
+     },
+     {
+      "t": "6ª (3 + 0)",
+      "p": 17.55
+     },
+     {
+      "t": "7ª (2 + 1)",
+      "p": 8.31
+     },
+     {
+      "t": "8ª (2 + 0)",
+      "p": 3
+     },
+     {
+      "t": "Reintegro",
+      "p": 1.5
+     }
+    ]
    },
    {
     "ymd": "2026-12-20",
@@ -11369,6 +11406,130 @@
  },
  "resq": {
   "quiniela": [
+   {
+    "ymd": "2026-12-27",
+    "j": 32,
+    "s": [
+     "1",
+     "2",
+     "2",
+     "X",
+     "1",
+     "X",
+     "2",
+     "2",
+     "1",
+     "X",
+     "1",
+     "2",
+     "2",
+     "2",
+     "1-1"
+    ],
+    "m": [
+     [
+      "Aston Villa",
+      "Leeds",
+      "2-0"
+     ],
+     [
+      "Everton",
+      "Sunderland",
+      "0-2"
+     ],
+     [
+      "Fulham",
+      "Brighton",
+      "0-4"
+     ],
+     [
+      "Ipswich Town",
+      "Brentford",
+      "0-0"
+     ],
+     [
+      "Tottenham",
+      "Bournemouth",
+      "1-0"
+     ],
+     [
+      "Hull City",
+      "Liverpool",
+      "1-1"
+     ],
+     [
+      "Newcastle",
+      "Manchester City",
+      "1-2"
+     ],
+     [
+      "Coventry",
+      "Chelsea",
+      "1-3"
+     ],
+     [
+      "Manchester United",
+      "Nottingham Forest",
+      "2-0"
+     ],
+     [
+      "Celtic",
+      "Motherwell",
+      "1-1"
+     ],
+     [
+      "Dundee",
+      "St. Mirren",
+      "3-2"
+     ],
+     [
+      "Falkirk",
+      "Dundee United",
+      "0-1"
+     ],
+     [
+      "St. Johnstone",
+      "Aberdeen",
+      "2-3"
+     ],
+     [
+      "Kilmarnock",
+      "Rangers",
+      "1-4"
+     ],
+     [
+      "Crystal Palace",
+      "Arsenal",
+      "1-1"
+     ]
+    ],
+    "prem": [
+     {
+      "t": "Pleno al 15",
+      "p": 0
+     },
+     {
+      "t": "1ª (14 Aciertos)",
+      "p": 79575.48
+     },
+     {
+      "t": "2ª (13 Aciertos)",
+      "p": 4973.47
+     },
+     {
+      "t": "3ª (12 Aciertos)",
+      "p": 348.61
+     },
+     {
+      "t": "4ª (11 Aciertos)",
+      "p": 33.25
+     },
+     {
+      "t": "5ª (10 Aciertos)",
+      "p": 5.21
+     }
+    ]
+   },
    {
     "ymd": "2026-12-20",
     "j": 31,

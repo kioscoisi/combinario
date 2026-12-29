@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aviso legal · Combinario</title>
 <meta name="description" content="Datos del titular de combinario.es, marcas, propiedad intelectual y responsabilidad.">
 <link rel="icon" type="image/png" href="../app/icon-192.png">
@@ -18,14 +18,16 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de Combinario y el texto: prepara tus reducidas y quinielas y comprueba tus premios">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fuentes/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../manual/estilo.css">
 </head>
 <body>
-<header class="top"><div class="in"><img src="../app/icon-192.png" alt=""><a href="../">Combinario<small>Información legal</small></a></div></header>
-<main>
-<nav aria-label="Información legal"><ul class="legnav"><li><a href="aviso-legal.html" aria-current="page">Aviso legal</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="cookies.html">Política de cookies</a></li><li><a href="condiciones.html">Condiciones de uso</a></li></ul></nav>
-<h1>Aviso legal</h1>
-<p class="nota">Última actualización: 20/11/2026</p>
+<a class="salta" href="#contenido">Ir al contenido</a>
+<header class="cab"><div class="caja"><a class="marca" href="../"><img src="../app/icon-192.png" alt="" width="36" height="36">Combinario</a><nav id="nav" aria-label="Principal"><a href="../#juegos">Juegos</a><a href="../#formas">Cómo se juega</a><a href="../manual/ejemplos.html">Ejemplos</a><a href="../videos/">Vídeos</a><a href="../manual/">Manual</a></nav><span class="bd"><a class="btn oro" href="../#instalar">Descargar</a></span><button class="menu" id="menu" type="button" aria-label="Menú" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button></div></header>
+<main id="contenido">
+<div class="franja"><div class="caja"><h1>Aviso legal</h1><p class="sub">Última actualización: 20/11/2026</p></div></div>
+<div class="caja hoja"><nav class="toc" aria-label="Información legal"><ul class="legnav"><li><a href="aviso-legal.html" aria-current="page">Aviso legal</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="cookies.html">Política de cookies</a></li><li><a href="condiciones.html">Condiciones de uso</a></li></ul></nav>
+<div class="texto">
 
 <h2>1. Quién es el titular</h2>
 <p>En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI), estos son los datos del titular de combinario.es y de la aplicación Combinario:</p>
@@ -63,10 +65,17 @@
 <h2>10. Ley aplicable</h2>
 <p>Se aplica la ley española. Si eres consumidor, puedes acudir a los juzgados de tu domicilio.</p>
 
+</div></div>
 </main>
-<footer><div class="legal"><p>Combinario es una aplicación independiente: no es oficial ni tiene relación con Loterías y Apuestas del Estado (SELAE). No vende apuestas.</p>
-<p><b>La ludopatía es un riesgo del juego. Solo para mayores de 18 años.</b> <a href="https://www.juegoseguro.es">www.juegoseguro.es</a></p>
-<p><a href="../">Inicio</a> · <a href="../manual/">Manual</a> · <a href="../legal/aviso-legal.html">Aviso legal</a> · <a href="../legal/privacidad.html">Política de privacidad</a> · <a href="../legal/cookies.html">Política de cookies</a> · <a href="../legal/condiciones.html">Condiciones de uso</a></p></div></footer>
+<footer class="resp"><div class="caja">
+<div class="g"><div><p class="gordo">La ludopatía es un riesgo del juego</p><p class="may">Solo para mayores de 18 años. <a href="https://www.juegoseguro.es">www.juegoseguro.es</a></p></div>
+<div><p><b>Ayuda gratuita y confidencial</b><br>FEJAR, <a href="tel:+34900200225">900 200 225</a></p><p><b>Autoprohibición</b><br><a href="https://www.ordenacionjuego.es">www.ordenacionjuego.es</a></p></div></div>
+<div class="pie"><p><b>Aviso legal.</b> Combinario es una aplicación independiente: no es oficial ni tiene relación con Loterías y Apuestas del Estado (SELAE). No vende apuestas; las jugadas se validan en un punto de venta. Los resultados, botes y partidos que enseña son informativos: valen siempre los oficiales. Ninguna reducida, filtro ni estadística cambia la probabilidad de que salga cada apuesta.</p>
+<p>Contacto: <a href="mailto:combinario.es@gmail.com">combinario.es@gmail.com</a></p>
+<nav aria-label="Pie"><a href="../">Inicio</a><a href="../manual/">Manual</a><a href="../videos/">Vídeos</a><a href="../legal/aviso-legal.html">Aviso legal</a><a href="../legal/privacidad.html">Privacidad</a><a href="../legal/cookies.html">Cookies</a><a href="../legal/condiciones.html">Condiciones de uso</a></nav></div>
+</div></footer>
+<script>{const m=document.getElementById('menu'),n=document.getElementById('nav'),a=v=>{m.setAttribute('aria-expanded',v);n.classList.toggle('abre',v)};m.addEventListener('click',()=>a(m.getAttribute('aria-expanded')!=='true'));document.addEventListener('keydown',e=>{if(e.key==='Escape')a(false)});
+const t=document.querySelector('.toc details');if(t){if(innerWidth<1000)t.open=false;const l=[...t.querySelectorAll('a')],o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)l.forEach(x=>x.classList.toggle('on',x.hash==='#'+e.target.id))},{rootMargin:'-90px 0px -65% 0px'});for(const x of l)o.observe(document.getElementById(x.hash.slice(1)))}}</script>
 <script src="/edad18.js" data-color="#13352B"></script>
 <script src="/juego-seguro.js"></script>
 </body>

@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Empezar · Manual de Combinario</title>
 <meta name="description" content="Instalar la app, la portada y las cinco pestañas">
 <link rel="icon" type="image/png" href="../app/icon-192.png">
@@ -18,44 +18,57 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de Combinario y el texto: prepara tus reducidas y quinielas y comprueba tus premios">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fuentes/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header class="top"><div class="in"><img src="../app/icon-192.png" alt=""><a href="index.html">Manual de Combinario<small>App de clientes · versión 2026122501</small></a></div></header>
-<main>
-<p><a href="index.html">‹ Índice del manual</a></p><h1>Empezar</h1><p class="aviso"><b>App independiente.</b> Combinario no es oficial ni tiene relación con Loterías y Apuestas del Estado (SELAE). No vende apuestas: solo te ayuda a prepararlas, y se validan y se pagan en un punto de venta. Solo para mayores de 18 años.</p>
-<p class="lead">Combinario te ayuda a preparar tus jugadas de los juegos de Loterías y Apuestas del Estado y a comprobar si tienen premio. La jugada la validas siempre en tu punto de venta.</p>
-<h2>Instalar la app</h2>
+<a class="salta" href="#contenido">Ir al contenido</a>
+<header class="cab"><div class="caja"><a class="marca" href="../"><img src="../app/icon-192.png" alt="" width="36" height="36">Combinario</a><nav id="nav" aria-label="Principal"><a href="../#juegos">Juegos</a><a href="../#formas">Cómo se juega</a><a href="../manual/ejemplos.html">Ejemplos</a><a href="../videos/">Vídeos</a><a href="../manual/" aria-current="page">Manual</a></nav><span class="bd"><a class="btn oro" href="../#instalar">Descargar</a></span><button class="menu" id="menu" type="button" aria-label="Menú" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button></div></header>
+<main id="contenido">
+<div class="franja"><div class="caja"><p class="miga"><a href="index.html">Manual</a></p><h1>Empezar</h1><p class="sub">Instalar la app, la portada y las cinco pestañas</p></div></div>
+<div class="caja hoja"><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><ol><li><a href="#p1">Instalar la app</a></li><li><a href="#p2">La primera vez</a></li><li><a href="#p3">La portada</a></li><li><a href="#p4">Las cinco pestañas de abajo</a></li><li><a href="#p5">Jugar paso a paso</a></li><li><a href="#p6">Internet</a></li><li><a href="#p7">Versión beta</a></li><li><a href="#p8">Modo oscuro y letra grande</a></li></ol></details></nav><div class="texto">
+<p class="aviso"><b>App independiente.</b> Combinario no es oficial ni tiene relación con Loterías y Apuestas del Estado (SELAE). No vende apuestas: solo te ayuda a prepararlas, y se validan y se pagan en un punto de venta. Solo para mayores de 18 años.</p>
+<p class="lead">Reducidas y desarrollos de lotería, con sus códigos QR para validar en tu punto de venta. Un desarrollo son todas las apuestas que salen de tu jugada, una a una. Después del sorteo, compruebas el resguardo con la cámara.</p>
+<h2 id="p1">Instalar la app</h2>
 <table><tr><th>Dónde</th><th>Cómo</th></tr>
-<tr><td>Android</td><td>En <a href="../">combinario.es</a>, pulsa «Descargar la beta para Android», abre el archivo descargado y pulsa «Instalar». Si el móvil lo pide, permite instalar desde esa fuente.</td></tr>
-<tr><td>iPhone, iPad u ordenador</td><td>Abre <a href="../">combinario.es</a> (en iPhone, con Safari), pulsa «Abrir la beta para iPhone» y, dentro de la app, «Compartir» › «Añadir a pantalla de inicio».</td></tr></table>
-<p>Si ya tenías una versión de antes del 6 de noviembre, sigue los pasos de «Si ya tenías la app» de <a href="../">combinario.es</a>: así no pierdes tus jugadas.</p>
-<h2>La primera vez</h2>
+<tr><td>Android</td><td>En <a href="../">combinario.es</a>, pulsa «Descargar para Android», abre el archivo descargado y pulsa «Instalar». Si el móvil lo pide, permite instalar desde esa fuente.</td></tr>
+<tr><td>iPhone, iPad u ordenador</td><td>Abre <a href="../">combinario.es</a> (en iPhone, con Safari), pulsa «Abrir en iPhone» y, dentro de la app, «Compartir» › «Añadir a pantalla de inicio».</td></tr></table>
+<p>Si ya tenías una versión de antes del 6 de noviembre, sigue los pasos de «Ya tenía la app» de <a href="../">combinario.es</a>: así no pierdes tus jugadas.</p>
+<h2 id="p2">La primera vez</h2>
 <p>La app te pregunta si eres mayor de 18 años y te pide aceptar las condiciones. Si eres menor de edad, no puedes usarla.</p>
 <div class="fig"><figure><img src="img/aviso-inicial.webp" alt="La primera pantalla: solo para mayores de 18 años." loading="lazy" width="720" height="1558"><figcaption>La primera pantalla: solo para mayores de 18 años.</figcaption></figure></div>
-<h2>La portada</h2>
+<h2 id="p3">La portada</h2>
 <p>Cada juego es una fila. A la izquierda va su inicial con el color del juego; en el centro, el nombre y hasta qué hora se puede jugar el próximo sorteo («Hoy, hasta las 21:00» sale en rojo si cierra hoy). A la derecha, si lo hay, el bote que publica Loterías.</p>
 <p>Debajo de la lista, la app dice de cuándo son los datos. Si tienen dos días o más, lo avisa.</p>
 <div class="fig"><figure><img src="img/inicio.webp" alt="La portada con todos los juegos." loading="lazy" width="720" height="1558"><figcaption>La portada con todos los juegos.</figcaption></figure></div>
-<h2>Las cinco pestañas de abajo</h2>
+<h2 id="p4">Las cinco pestañas de abajo</h2>
 <table><tr><th>Pestaña</th><th>Para qué sirve</th></tr>
 <tr><td>Juegos</td><td>Volver a la portada y elegir juego.</td></tr>
 <tr><td>Mis boletos</td><td>Las jugadas que has guardado y la copia de seguridad.</td></tr>
 <tr><td>Escanear</td><td>Leer el QR de un resguardo o el código de un décimo para saber si tiene premio.</td></tr>
 <tr><td>Resultados</td><td>Los últimos resultados y botes de cada juego, lo que paga cada categoría («Ver premios»), los sorteos anteriores y la lista de premios de Lotería Nacional.</td></tr>
 <tr><td>Más</td><td>Versión beta, tu punto de venta, información legal, copia de seguridad y ajustes.</td></tr></table>
-<h2>Jugar paso a paso</h2>
+<h2 id="p5">Jugar paso a paso</h2>
 <p>Al tocar un juego, la app te lleva por pasos, con una barra arriba que dice en cuál estás: cómo quieres jugar, tus números (o tus pronósticos), el resumen y, al final, los QR para el punto de venta. Abajo tienes siempre lo que llevas (apuestas y euros) y el botón para seguir; «‹» vuelve al paso anterior y «Salir», a la portada.</p>
-<h2>Internet</h2>
+<h2 id="p6">Internet</h2>
 <p>Para calcular las reducidas y sacar los QR la app necesita internet: esos cálculos se hacen en el servidor de Combinario. Mientras tanto sale «Calculando…». Sin conexión, la app te lo dice y puedes seguir preparando y guardando jugadas.</p>
-<h2>Versión beta</h2>
+<h2 id="p7">Versión beta</h2>
 <p>Hasta el 01/02/2027 la app es una versión de prueba con todo desbloqueado. Si ves algo que no va bien, en <kbd>Más</kbd> › «Versión beta» puedes avisar por WhatsApp o por correo.</p>
-<h2>Modo oscuro y letra grande</h2>
+<h2 id="p8">Modo oscuro y letra grande</h2>
 <p>Si tu móvil está en modo oscuro, la app también. La letra grande se activa en <kbd>Más</kbd> › Ajustes.</p>
 
 <nav class="nav2"><a href="index.html">‹ Índice</a><a href="primitiva.html">La Primitiva ›</a></nav>
+</div></div>
 </main>
-<footer><div class="legal"><p><b>Aviso legal.</b> Combinario es una aplicación independiente: no es oficial ni tiene relación con Loterías y Apuestas del Estado (SELAE). No vende apuestas; las jugadas se validan en un punto de venta. Los resultados, botes y partidos que enseña son informativos: valen siempre los oficiales.</p><p><b>La ludopatía es un riesgo del juego. Solo para mayores de 18 años.</b> <a href="https://www.juegoseguro.es">www.juegoseguro.es</a>. Ninguna reducida, filtro ni estadística cambia la probabilidad de que salga cada apuesta. Ayuda gratuita y confidencial: FEJAR, 900 200 225. Autoprohibición: <a href="https://www.ordenacionjuego.es">www.ordenacionjuego.es</a>.</p><p>Manual de la versión 2026122501 de la app de clientes · actualizado el 24/12/2026 · Contacto: <a href="mailto:combinario.es@gmail.com">combinario.es@gmail.com</a></p><p><a href="../">Inicio</a> · <a href="../legal/aviso-legal.html">Aviso legal</a> · <a href="../legal/privacidad.html">Privacidad</a> · <a href="../legal/cookies.html">Cookies</a> · <a href="../legal/condiciones.html">Condiciones de uso</a></p></div></footer>
+<footer class="resp"><div class="caja">
+<div class="g"><div><p class="gordo">La ludopatía es un riesgo del juego</p><p class="may">Solo para mayores de 18 años. <a href="https://www.juegoseguro.es">www.juegoseguro.es</a></p></div>
+<div><p><b>Ayuda gratuita y confidencial</b><br>FEJAR, <a href="tel:+34900200225">900 200 225</a></p><p><b>Autoprohibición</b><br><a href="https://www.ordenacionjuego.es">www.ordenacionjuego.es</a></p></div></div>
+<div class="pie"><p><b>Aviso legal.</b> Combinario es una aplicación independiente: no es oficial ni tiene relación con Loterías y Apuestas del Estado (SELAE). No vende apuestas; las jugadas se validan en un punto de venta. Los resultados, botes y partidos que enseña son informativos: valen siempre los oficiales. Ninguna reducida, filtro ni estadística cambia la probabilidad de que salga cada apuesta.</p>
+<p>Contacto: <a href="mailto:combinario.es@gmail.com">combinario.es@gmail.com</a></p>
+<nav aria-label="Pie"><a href="../">Inicio</a><a href="../manual/">Manual</a><a href="../videos/">Vídeos</a><a href="../legal/aviso-legal.html">Aviso legal</a><a href="../legal/privacidad.html">Privacidad</a><a href="../legal/cookies.html">Cookies</a><a href="../legal/condiciones.html">Condiciones de uso</a></nav></div>
+</div></footer>
+<script>{const m=document.getElementById('menu'),n=document.getElementById('nav'),a=v=>{m.setAttribute('aria-expanded',v);n.classList.toggle('abre',v)};m.addEventListener('click',()=>a(m.getAttribute('aria-expanded')!=='true'));document.addEventListener('keydown',e=>{if(e.key==='Escape')a(false)});
+const t=document.querySelector('.toc details');if(t){if(innerWidth<1000)t.open=false;const l=[...t.querySelectorAll('a')],o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)l.forEach(x=>x.classList.toggle('on',x.hash==='#'+e.target.id))},{rootMargin:'-90px 0px -65% 0px'});for(const x of l)o.observe(document.getElementById(x.hash.slice(1)))}}</script>
 <script src="/edad18.js" data-color="#13352B"></script>
 <script src="/juego-seguro.js"></script>
 </body>

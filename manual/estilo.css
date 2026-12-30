@@ -71,7 +71,7 @@ th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:
 tr>:last-child{padding-right:0}
 th{font-weight:700;border-bottom:3px solid var(--c);line-height:1.25}
 th[scope=row]{border-bottom:1.5px solid var(--linea);width:34%}
-.tw{overflow-x:auto}.tw table{font-size:16px}.tw td{white-space:nowrap}
+.tw{overflow-x:auto}.tw table{font-size:16px}.tw td{white-space:nowrap}@media(max-width:600px){.tw th,.tw td{padding-right:8px}}
 td{overflow-wrap:anywhere}.texto tr:not(:has(td:nth-child(3))) td:first-child{overflow-wrap:break-word}
 td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 
